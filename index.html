@@ -1,0 +1,2706 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Mariah Mervette D. Mescala, Industrial Engineer specializing in supply chain operations, data analytics, and process improvement.">
+<title>Mariah Mervette D. Mescala | Industrial Engineer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --white: #F7F8FA;
+  --pink: #E8EDF2;
+  --rose: #AAB8C6;
+  --rose-dark: #36516B;
+  --charcoal: #243447;
+  --muted: #626B75;
+  --line: #DCE2E8;
+  --cream: #FFFFFF;
+
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'DM Sans', sans-serif;
+  --container: 1320px;
+}
+.container {
+  width: min(var(--container), 92%);
+  margin: auto;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: var(--white);
+  color: var(--charcoal);
+  font-family: var(--sans);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+body, button, input, textarea {
+  font-family: var(--sans);
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(var(--container), 88%);
+  margin: auto;
+}
+
+.section {
+  padding: 110px 0;
+}
+
+.section-heading {
+  margin-bottom: 48px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--rose-dark);
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 13px;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--rose-dark);
+}
+
+.section-title {
+  font-family: var(--serif);
+  font-size: clamp(35px, 5vw, 49px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--charcoal);
+}
+
+.section-title em {
+  color: var(--rose-dark);
+  font-weight: 500;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 530px;
+  margin-top: 15px;
+  line-height: 1.9;
+}
+
+/* NAVIGATION */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(247,248,250,.95);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar {
+  height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-family: var(--sans);
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -.7px;
+}
+
+.brand span {
+  color: var(--rose-dark);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 12px;
+  color: var(--charcoal);
+  font-weight: 600;
+  position: relative;
+  transition: .25s;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0;
+  height: 2px;
+  background: var(--rose-dark);
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--rose-dark);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-contact {
+  padding: 11px 22px;
+  background: var(--rose-dark);
+  color: white;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.nav-contact:hover {
+  background: var(--charcoal);
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 26px;
+  color: var(--charcoal);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 760px;
+  display: flex;
+  align-items: center;
+  padding-top: 78px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  width: 430px;
+  height: 430px;
+  border-radius: 50%;
+  background: var(--pink);
+  opacity: .75;
+  position: absolute;
+  right: -190px;
+  top: 60px;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border: 1px solid var(--rose);
+  border-radius: 50%;
+  right: 12%;
+  bottom: -130px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 80px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-label {
+  color: var(--rose-dark);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+}
+
+.hero h1 em {
+  color: var(--rose-dark);
+  font-weight: 500;
+}
+
+.hero-description {
+  max-width: 480px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+  margin: 25px 0 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 25px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--rose-dark);
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--rose-dark);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--charcoal);
+  border-color: var(--charcoal);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--charcoal);
+}
+
+.btn-outline:hover {
+  background: var(--pink);
+  transform: translateY(-3px);
+}
+
+.hero-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 55px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.availability-dot {
+  width: 8px;
+  height: 8px;
+  background: #6C9A7A;
+  border-radius: 50%;
+}
+
+/* PROFILE IMAGE */
+
+.photo-frame {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+}
+
+.photo-frame::before {
+  content: "";
+  position: absolute;
+  inset: 18px -18px -18px 18px;
+  border: 1px solid var(--rose);
+}
+
+.photo-placeholder {
+  min-height: 490px;
+  background: var(--pink);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--rose-dark);
+  text-align: center;
+  padding: 30px;
+  overflow: hidden;
+}
+
+.photo-placeholder .photo-icon {
+  font-size: 38px;
+}
+
+.photo-placeholder strong {
+  font-family: var(--serif);
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.photo-placeholder span {
+  font-size: 11px;
+  opacity: .8;
+}
+
+.photo-placeholder img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.floating-note {
+  position: absolute;
+  bottom: 45px;
+  left: -55px;
+  background: var(--cream);
+  padding: 17px 22px;
+  box-shadow: 0 5px 25px rgba(36,52,71,.10);
+  border-left: 3px solid var(--rose-dark);
+  font-family: var(--serif);
+  font-size: 17px;
+  color: var(--rose-dark);
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--cream);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.about-image {
+  position: relative;
+  width: 100%;
+  min-height: 430px;
+  height: 430px;
+  background: var(--pink);
+  overflow: hidden;
+}
+
+.about-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
+}
+
+.about-image-content {
+  color: var(--rose-dark);
+}
+
+.about-image-content span {
+  display: block;
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.about-image-content strong {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.about-text .section-title {
+  margin-bottom: 23px;
+}
+
+.about-text p {
+  font-size: 13px;
+  line-height: 2;
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+.about-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid var(--line);
+}
+
+.detail-item span {
+  display: block;
+  font-size: 10px;
+  color: var(--rose-dark);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.detail-item strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* SERVICES */
+
+.services {
+  background: var(--white);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: var(--cream);
+  padding: 38px 30px;
+  border: 1px solid var(--line);
+  transition: .3s;
+  min-height: 280px;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--rose-dark);
+  box-shadow: 0 12px 30px rgba(36,52,71,.07);
+}
+
+.service-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: var(--pink);
+  color: var(--rose-dark);
+  font-size: 22px;
+  margin-bottom: 28px;
+}
+
+.service-card h3 {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 13px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.service-number {
+  display: block;
+  font-size: 10px;
+  color: var(--rose-dark);
+  letter-spacing: 2px;
+  margin-top: 25px;
+}
+
+/* PROJECTS */
+
+.projects {
+  background: var(--cream);
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: transparent;
+  border: 1px solid var(--line);
+  padding: 9px 17px;
+  color: var(--muted);
+  font-size: 11px;
+  transition: .25s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--rose-dark);
+  color: white;
+  border-color: var(--rose-dark);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 42px 28px;
+}
+
+.project-card {
+  cursor: pointer;
+  min-width: 0;
+}
+
+.project-image {
+  height: 330px;
+  position: relative;
+  overflow: hidden;
+  background: var(--pink);
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.06);
+}
+
+.project-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--rose-dark);
+  text-align: center;
+  padding: 20px;
+}
+
+.project-placeholder span {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.project-placeholder strong {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.project-placeholder small {
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(36,52,71,.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: .3s;
+}
+
+.project-overlay span {
+  border: 1px solid white;
+  padding: 11px 20px;
+  color: white;
+  font-size: 11px;
+}
+
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+.project-info {
+  padding-top: 18px;
+}
+
+.project-info span {
+  color: var(--rose-dark);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.project-info h3 {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.project-info p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* SKILLS */
+
+.skills {
+  background: var(--white);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skill-group {
+  padding: 30px;
+  border: 1px solid var(--line);
+  background: var(--cream);
+}
+
+.skill-group h3 {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.skill-tags {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.skill-tag {
+  padding: 9px 15px;
+  background: var(--pink);
+  color: var(--charcoal);
+  font-size: 11px;
+}
+
+
+/* EXPERIENCE & EDUCATION */
+.experience { background: var(--white); }
+.timeline { border-left: 1px solid var(--rose); margin-left: 8px; padding-left: 34px; }
+.timeline-item { position: relative; padding: 0 0 38px; }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-item::before { content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--rose-dark); left: -40px; top: 8px; }
+.timeline-meta { color: var(--rose-dark); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+.timeline-item h3 { font-family: var(--serif); font-size: 24px; font-weight: 500; margin: 5px 0 2px; }
+.timeline-company { color: var(--muted); font-size: 12px; font-weight: 600; margin-bottom: 12px; }
+.timeline-item ul { padding-left: 18px; color: var(--muted); font-size: 12px; line-height: 1.9; }
+.timeline-item li { margin-bottom: 5px; }
+.education { background: var(--cream); }
+.education-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 25px; }
+.education-card, .recognition-card { border: 1px solid var(--line); padding: 30px; background: var(--white); }
+.education-card h3, .recognition-card h3 { font-family: var(--serif); font-size: 23px; font-weight: 500; margin: 8px 0; }
+.education-card p, .recognition-card p, .recognition-card li { color: var(--muted); font-size: 12px; line-height: 1.9; }
+.education-card .edu-meta { color: var(--rose-dark); font-size: 10px; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase; }
+.recognition-card ul { padding-left: 18px; margin-top: 12px; }
+.publication-list { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+.publication-list a { color: var(--rose-dark); text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width:760px) { .education-grid { grid-template-columns: 1fr; } }
+
+/* CONTACT */
+
+.contact {
+  background: var(--cream);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 75px;
+}
+
+.contact-intro h2 {
+  font-family: var(--serif);
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.contact-intro h2 em {
+  color: var(--rose-dark);
+}
+
+.contact-intro p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.contact-item-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: var(--pink);
+  color: var(--rose-dark);
+}
+
+.contact-item small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.contact-item strong {
+  font-size: 12px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.social-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.social-links a {
+  font-size: 11px;
+  color: var(--rose-dark);
+  border-bottom: 1px solid var(--rose);
+  padding-bottom: 4px;
+}
+
+.contact-form {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 38px;
+}
+
+.contact-form h3 {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-group {
+  margin-bottom: 19px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  padding: 13px 15px;
+  font-size: 12px;
+  color: var(--charcoal);
+  outline: none;
+  transition: .25s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--rose-dark);
+}
+
+.form-group textarea {
+  height: 125px;
+  resize: vertical;
+}
+
+.form-submit {
+  width: 100%;
+  border: none;
+  background: var(--rose-dark);
+  color: white;
+  padding: 15px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.form-submit:hover {
+  background: var(--charcoal);
+}
+
+#formStatus {
+  font-size: 11px;
+  margin-top: 15px;
+  color: var(--rose-dark);
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--charcoal);
+  color: white;
+  padding: 45px 0 25px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding-bottom: 30px;
+}
+
+.footer-logo {
+  font-family: var(--sans);
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.footer-logo span {
+  color: var(--rose);
+}
+
+.footer-top p {
+  color: #DCE2E8;
+  font-size: 11px;
+}
+
+.footer-bottom {
+  padding-top: 22px;
+  border-top: 1px solid #526174;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #DCE2E8;
+  font-size: 10px;
+}
+
+/* PROJECT PREVIEW MODAL */
+
+.preview-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(22,34,49,.85);
+  padding: 25px;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-modal.show {
+  display: flex;
+}
+
+.preview-content {
+  width: min(750px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--white);
+  position: relative;
+  padding: 20px;
+}
+
+.preview-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  border: none;
+  background: white;
+  font-size: 22px;
+}
+
+.preview-content img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  background: var(--pink);
+}
+
+.preview-content h3 {
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+.preview-content p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 7px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 950px) {
+  .hero-grid {
+    gap: 45px;
+  }
+
+  .about-grid {
+    gap: 45px;
+  }
+
+  .contact-grid {
+    gap: 35px;
+  }
+
+  .photo-placeholder {
+    min-height: 420px;
+  }
+
+  .project-image {
+    height: 280px;
+  }
+}
+
+@media(max-width: 760px) {
+  .section {
+    padding: 80px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 6%;
+    gap: 18px;
+    border-bottom: 1px solid var(--line);
+    transform: translateY(-10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-contact {
+    display: none;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 145px 0 85px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons, .hero-note {
+    justify-content: center;
+  }
+
+  .photo-frame {
+    max-width: 350px;
+  }
+
+  .photo-placeholder {
+    min-height: 430px;
+  }
+
+  .floating-note {
+    left: -15px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image {
+    min-height: 380px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: auto;
+  }
+
+  .projects-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 27px;
+  }
+}
+
+@media(max-width: 520px) {
+  .container {
+    width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 49px;
+  }
+
+  .section-title {
+    font-size: 36px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .project-image {
+    height: 260px;
+  }
+
+  .about-details {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .filter-btn {
+    padding: 8px 13px;
+  }
+}
+
+
+/* SUBTLE ACCENT COLORS — original blue-gray palette preserved */
+:root {
+  --accent-teal: #4F7C78;
+  --accent-amber: #C49A55;
+}
+
+/* Teal adds a restrained secondary tone without replacing the original blue */
+.service-icon,
+.contact-item-icon {
+  background: rgba(79, 124, 120, .12);
+  color: var(--accent-teal);
+}
+
+.service-card:hover {
+  border-color: var(--accent-teal);
+}
+
+.skill-tag {
+  background: rgba(79, 124, 120, .10);
+  border: 1px solid rgba(79, 124, 120, .16);
+}
+
+.project-placeholder {
+  background: linear-gradient(135deg, var(--pink) 0%, rgba(79, 124, 120, .10) 100%);
+}
+
+.project-info span,
+.publication-list a:hover,
+.social-links a:hover {
+  color: var(--accent-teal);
+}
+
+/* Balanced typography accents: keep body copy dark and use color only for emphasis */
+.hero h1 em,
+.section-title em {
+  color: var(--accent-teal);
+}
+
+.service-number,
+.education-card .edu-meta {
+  color: var(--accent-amber);
+}
+
+.skill-tag {
+  color: var(--rose-dark);
+}
+
+/* Amber is reserved for tiny details so the design stays professional */
+.timeline-item::before {
+  background: var(--accent-amber);
+  box-shadow: 0 0 0 4px rgba(196, 154, 85, .14);
+}
+
+.availability-dot {
+  background: var(--accent-teal);
+}
+
+.hero::after {
+  border-color: rgba(196, 154, 85, .65);
+}
+
+.floating-note {
+  border-left-color: var(--accent-amber);
+}
+
+.footer-logo span {
+  color: var(--accent-amber);
+}
+
+.nav-contact:hover,
+.form-submit:hover {
+  background: var(--accent-teal);
+}
+
+
+
+/* =========================================================
+   EDITORIAL / MAGAZINE REDESIGN
+   Original blue-gray palette retained; teal and amber are accents.
+   ========================================================= */
+:root {
+  --accent-teal: #4F7C78;
+  --accent-amber: #C49A55;
+  --ink-deep: #1D2B39;
+  --paper: #F7F8FA;
+}
+body { background: var(--paper); }
+::selection { background: var(--accent-teal); color: #fff; }
+.container { width: min(1380px, 90%); }
+.section { padding: clamp(76px, 9vw, 126px) 0; }
+.section-heading { margin-bottom: 42px; }
+.eyebrow { color: var(--accent-teal); letter-spacing: 3px; font-size: 10px; }
+.eyebrow::before { background: var(--accent-amber); width: 30px; height: 2px; }
+.section-title { font-size: clamp(42px, 6vw, 76px); letter-spacing: -.055em; line-height: .98; }
+.section-title em { color: var(--accent-teal); font-style: italic; }
+.section-subtitle { max-width: 600px; font-size: 14px; }
+
+/* Navigation */
+header { background: rgba(247,248,250,.92); border-bottom: 1px solid #cbd4dc; }
+.navbar { height: 72px; }
+.brand { text-transform: lowercase; letter-spacing: -1.5px; font-size: 25px; }
+.brand span { color: var(--accent-teal); }
+.nav-links { gap: clamp(14px, 2.4vw, 34px); }
+.nav-links a { text-transform: uppercase; letter-spacing: 1.2px; font-size: 10px; }
+.nav-links a::after { background: var(--accent-amber); height: 2px; }
+.nav-contact { background: var(--ink-deep); border-radius: 0; text-transform: uppercase; letter-spacing: 1px; font-size: 10px; }
+.nav-contact:hover { background: var(--accent-teal); }
+
+/* Hero — oversized editorial cover */
+.hero {
+  min-height: min(850px, 100vh);
+  padding: 112px 0 70px;
+  background: var(--pink);
+  border-bottom: 8px solid var(--ink-deep);
+}
+.hero::before {
+  width: 42vw; height: 42vw; max-width: 620px; max-height: 620px;
+  right: -10vw; top: 12%; opacity: .6; background: #d4dfe7;
+}
+.hero::after {
+  width: 190px; height: 190px; right: 38%; bottom: -110px;
+  border: 1px solid var(--accent-amber); border-radius: 50%;
+  background: transparent; opacity: .8;
+}
+.hero-grid {
+  position: relative; z-index: 1;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+  align-items: center; gap: clamp(24px, 5vw, 76px);
+}
+.hero-label {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--ink-deep); color: white;
+  padding: 9px 13px; margin-bottom: 28px;
+  font-size: 9px; letter-spacing: 2px; font-weight: 700;
+}
+.hero-label::before { content: ""; width: 7px; height: 7px; background: var(--accent-amber); border-radius: 50%; }
+.hero h1 {
+  font-family: var(--sans); font-weight: 700;
+  font-size: clamp(64px, 9.2vw, 132px);
+  line-height: .82; letter-spacing: -.095em;
+  text-transform: uppercase; max-width: 850px;
+  color: var(--ink-deep);
+}
+.hero h1 em {
+  display: inline-block; color: var(--accent-teal);
+  font-family: var(--serif); font-weight: 500;
+  font-size: .73em; letter-spacing: -.07em;
+  text-transform: none; line-height: 1.1;
+}
+.hero-description {
+  max-width: 560px; margin-top: 28px;
+  font-size: 14px; line-height: 1.85; color: #455463;
+  border-left: 3px solid var(--accent-amber); padding-left: 18px;
+}
+.hero-description strong { color: var(--ink-deep); }
+.hero-buttons { margin-top: 28px; gap: 12px; }
+.btn { border-radius: 0; padding: 14px 22px; font-size: 10px; text-transform: uppercase; letter-spacing: 1.2px; }
+.btn-primary { background: var(--ink-deep); }
+.btn-primary:hover { background: var(--accent-teal); }
+.btn-outline { border: 1px solid var(--ink-deep); color: var(--ink-deep); }
+.btn-outline:hover { background: var(--accent-amber); border-color: var(--accent-amber); color: var(--ink-deep); }
+.hero-note { font-size: 10px; letter-spacing: .3px; margin-top: 28px; color: #596674; }
+.availability-dot { background: var(--accent-teal); box-shadow: 0 0 0 5px rgba(79,124,120,.14); }
+.hero-visual { align-self: stretch; display: flex; align-items: center; }
+.photo-frame {
+  width: 100%; max-width: 500px; margin-left: auto;
+  position: relative; padding: 14px;
+  background: var(--ink-deep); box-shadow: 18px 18px 0 var(--accent-amber);
+  transform: rotate(1.2deg);
+}
+.photo-placeholder {
+  min-height: 470px; height: min(58vw, 590px);
+  background: #cbd5de; overflow: hidden; position: relative;
+  display: flex; align-items: flex-end; justify-content: flex-start;
+}
+.photo-placeholder img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+.photo-placeholder strong {
+  position: relative; z-index: 1; width: 100%;
+  padding: 48px 18px 16px; color: white;
+  font-family: var(--serif); font-size: 22px; font-weight: 500;
+  background: linear-gradient(transparent, rgba(20,32,44,.78));
+}
+.floating-note {
+  position: absolute; right: -26px; top: 26px;
+  background: var(--accent-teal); color: white;
+  border: 0; border-radius: 0; padding: 13px 16px;
+  font-size: 10px; text-transform: uppercase; letter-spacing: 1px;
+  box-shadow: 5px 5px 0 rgba(29,43,57,.18);
+}
+
+/* About panel */
+.about { background: var(--white); }
+.about-grid {
+  display: grid; grid-template-columns: .82fr 1.18fr;
+  align-items: stretch; gap: clamp(28px, 6vw, 86px);
+}
+.about-image {
+  min-height: 520px; background: var(--rose);
+  border: 10px solid var(--ink-deep); position: relative;
+  box-shadow: 14px 14px 0 var(--pink);
+}
+.about-image::before {
+  content: "PROFILE / 01"; position: absolute; z-index: 2;
+  left: 16px; top: 16px; padding: 7px 10px;
+  background: var(--accent-amber); color: var(--ink-deep);
+  font-size: 9px; letter-spacing: 1.6px; font-weight: 700;
+}
+.about-image img { width: 100%; height: 100%; min-height: 500px; object-fit: cover; }
+.about-text { padding: 18px 0; }
+.about-text .section-title { max-width: 620px; margin-bottom: 26px; }
+.about-text > p { font-size: 13px; line-height: 1.9; color: var(--muted); margin-bottom: 15px; }
+.about-details {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0; margin-top: 30px; border-top: 1px solid var(--line);
+}
+.detail-item { padding: 16px 12px 16px 0; border-bottom: 1px solid var(--line); }
+.detail-item span { color: var(--accent-teal); font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; }
+.detail-item strong { display: block; color: var(--ink-deep); font-size: 12px; margin-top: 4px; }
+
+/* Expertise cards */
+.services { background: var(--ink-deep); color: white; }
+.services .eyebrow { color: #a9c8c2; }
+.services .section-title { color: white; }
+.services .section-title em { color: #d5ad6a; }
+.services .section-subtitle { color: #c1cbd4; }
+.service-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: #607181; border: 1px solid #607181; }
+.service-card {
+  background: var(--ink-deep); border: 0; border-radius: 0;
+  padding: clamp(24px, 3vw, 42px); min-height: 290px;
+  transition: .3s; position: relative; overflow: hidden;
+}
+.service-card::after {
+  content: ""; position: absolute; width: 100px; height: 100px;
+  right: -45px; top: -45px; border: 1px solid rgba(196,154,85,.5);
+  border-radius: 50%;
+}
+.service-card:hover { background: #2c4052; transform: translateY(-5px); }
+.service-icon { color: var(--accent-amber); font-size: 28px; margin-bottom: 35px; }
+.service-card h3 { color: white; font-family: var(--serif); font-size: 25px; line-height: 1.15; }
+.service-card p { color: #c3cdd6; font-size: 12px; line-height: 1.8; margin-top: 14px; }
+.service-number { color: #a9c8c2; font-size: 9px; letter-spacing: 2px; margin-top: 28px; }
+
+/* Career timeline */
+.experience { background: #e8edf2; }
+.timeline { border-left: 1px solid #aab8c6; margin-left: 8px; padding-left: clamp(24px, 5vw, 64px); }
+.timeline-item {
+  background: var(--white); border: 0; border-left: 4px solid var(--accent-teal);
+  border-radius: 0; padding: clamp(22px, 3vw, 38px);
+  margin-bottom: 18px; box-shadow: 8px 8px 0 rgba(54,81,107,.08);
+  position: relative;
+}
+.timeline-item::before {
+  content: ""; position: absolute; left: calc(clamp(24px, 5vw, 64px) * -1 - 8px);
+  top: 32px; width: 13px; height: 13px; background: var(--accent-amber);
+  border: 3px solid #e8edf2; border-radius: 50%;
+}
+.timeline-meta { color: var(--accent-teal); font-size: 9px; letter-spacing: 1.8px; text-transform: uppercase; font-weight: 700; }
+.timeline-item h3 { font-family: var(--serif); font-size: clamp(23px, 3vw, 32px); color: var(--ink-deep); margin: 7px 0; }
+.timeline-company { color: var(--rose-dark); font-size: 11px; font-weight: 700; }
+.timeline-item ul { margin-top: 18px; padding-left: 18px; }
+.timeline-item li { color: var(--muted); font-size: 12px; line-height: 1.8; margin: 7px 0; }
+
+/* Contributions — gallery cards */
+.projects { background: var(--white); }
+.projects-header { align-items: end; gap: 28px; }
+.filters { display: flex; flex-wrap: wrap; gap: 7px; }
+.filter-btn {
+  border-radius: 0; border: 1px solid var(--line); padding: 9px 13px;
+  color: var(--ink-deep); font-size: 9px; text-transform: uppercase; letter-spacing: .8px;
+}
+.filter-btn.active, .filter-btn:hover { background: var(--ink-deep); color: white; border-color: var(--ink-deep); }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.project-card { background: #e8edf2; border: 0; border-radius: 0; overflow: hidden; }
+.project-image { min-height: 245px; background: #d5dee6; border-radius: 0; overflow: hidden; }
+.project-placeholder {
+  min-height: 245px; display: flex; flex-direction: column;
+  align-items: flex-start; justify-content: flex-end;
+  padding: 26px; background:
+    linear-gradient(135deg, rgba(36,52,71,.04) 25%, transparent 25%) 0 0/22px 22px,
+    linear-gradient(135deg, #d7e0e8, #aab8c6);
+  color: var(--ink-deep); position: relative;
+}
+.project-placeholder::before {
+  content: "SELECTED WORK / CASE FILE"; position: absolute; top: 18px; left: 20px;
+  color: var(--accent-teal); font-size: 8px; letter-spacing: 2px; font-weight: 700;
+}
+.project-placeholder span { color: var(--accent-amber); font-size: 35px; margin-bottom: 12px; }
+.project-placeholder strong { font-family: var(--serif); font-size: clamp(24px, 3vw, 34px); line-height: 1.05; }
+.project-placeholder small { color: #435466; font-size: 10px; letter-spacing: 1px; margin-top: 9px; }
+.project-overlay { border-radius: 0; background: rgba(29,43,57,.88); }
+.project-info { padding: 23px 25px 26px; }
+.project-info > span { color: var(--accent-teal); font-size: 9px; text-transform: uppercase; letter-spacing: 1.5px; }
+.project-info h3 { font-family: var(--serif); color: var(--ink-deep); font-size: 24px; line-height: 1.15; margin: 8px 0; }
+.project-info p { color: var(--muted); font-size: 12px; line-height: 1.75; }
+
+/* Skills and education */
+.skills { background: #e8edf2; }
+.skills-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: #c7d1da; border: 1px solid #c7d1da; }
+.skill-group { background: var(--white); padding: 26px; border: 0; border-radius: 0; }
+.skill-group h3 { color: var(--ink-deep); font-family: var(--serif); font-size: 20px; margin-bottom: 18px; }
+.skill-tags { gap: 7px; }
+.skill-tag { background: #e8edf2; color: #36516b; border: 1px solid #d3dce4; border-radius: 0; font-size: 10px; padding: 7px 10px; }
+.skill-tag:nth-child(3n) { border-color: rgba(79,124,120,.35); color: var(--accent-teal); }
+.education { background: var(--white); }
+.education-grid { gap: 1px; background: #c7d1da; border: 1px solid #c7d1da; }
+.education-card, .recognition-card {
+  border: 0; border-radius: 0; background: #e8edf2; padding: clamp(24px, 3vw, 38px);
+}
+.edu-meta { color: var(--accent-teal); font-size: 9px; letter-spacing: 1.7px; text-transform: uppercase; }
+.education-card h3, .recognition-card h3 { color: var(--ink-deep); font-family: var(--serif); font-size: 27px; line-height: 1.15; margin: 12px 0; }
+.publication-list a { color: var(--accent-teal); }
+.recognition-card li { color: var(--muted); font-size: 12px; line-height: 1.8; margin: 8px 0; }
+
+/* Contact as a dark closing spread */
+.contact { background: var(--ink-deep); color: white; position: relative; overflow: hidden; }
+.contact::after {
+  content: "LET'S CONNECT"; position: absolute; right: -2%; bottom: -5%;
+  color: rgba(255,255,255,.035); font-size: clamp(70px, 14vw, 190px);
+  font-weight: 700; letter-spacing: -.08em; white-space: nowrap; pointer-events: none;
+}
+.contact .eyebrow { color: #a9c8c2; }
+.contact-intro h2 { color: white; font-family: var(--sans); font-size: clamp(45px, 6vw, 78px); line-height: .98; letter-spacing: -.06em; }
+.contact-intro h2 em { color: #d5ad6a; font-family: var(--serif); }
+.contact-intro > p { color: #c1cbd4; }
+.contact-item { border-bottom: 1px solid #536577; padding: 16px 0; }
+.contact-item-icon { color: var(--accent-amber); }
+.contact-item small { color: #a9c8c2; text-transform: uppercase; letter-spacing: 1.3px; font-size: 9px; }
+.contact-item strong { color: white; font-size: 12px; }
+.social-links a { color: #d5ad6a; }
+.contact-form { position: relative; z-index: 1; background: #f7f8fa; border: 0; border-radius: 0; padding: clamp(24px, 4vw, 44px); }
+.contact-form h3 { color: var(--ink-deep); font-family: var(--serif); font-size: 29px; }
+.form-group label { color: var(--ink-deep); font-size: 10px; text-transform: uppercase; letter-spacing: 1px; }
+.form-group input, .form-group textarea { border-radius: 0; border: 1px solid #d4dce3; background: white; }
+.form-group input:focus, .form-group textarea:focus { border-color: var(--accent-teal); }
+.form-submit { background: var(--accent-teal); border-radius: 0; text-transform: uppercase; letter-spacing: 1.2px; font-size: 10px; }
+.form-submit:hover { background: var(--ink-deep); }
+footer { background: #172431; color: #c1cbd4; }
+.footer-logo { color: white; }
+.footer-logo span { color: var(--accent-amber); }
+.footer-top p { color: #a9c8c2; }
+.footer-bottom { border-top-color: #425466; }
+
+/* Responsive editorial composition */
+@media (max-width: 900px) {
+  .hero { min-height: auto; padding: 130px 0 75px; }
+  .hero-grid { grid-template-columns: 1fr .78fr; gap: 25px; }
+  .hero h1 { font-size: clamp(58px, 9vw, 88px); }
+  .photo-placeholder { min-height: 390px; height: 48vw; }
+  .about-grid { grid-template-columns: .75fr 1.25fr; gap: 32px; }
+  .about-image, .about-image img { min-height: 420px; }
+  .skills-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 680px) {
+  .container { width: 90%; }
+  .section { padding: 72px 0; }
+  .navbar { height: 66px; }
+  .nav-contact { display: none; }
+  .hero { padding: 108px 0 60px; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: clamp(58px, 17vw, 88px); }
+  .hero-label { font-size: 8px; letter-spacing: 1.3px; }
+  .hero-visual { margin: 22px 16px 0 0; }
+  .photo-frame { max-width: none; }
+  .photo-placeholder { min-height: 420px; height: 112vw; max-height: 560px; }
+  .floating-note { right: -14px; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-image { min-height: 390px; max-width: 440px; }
+  .about-image img { min-height: 390px; }
+  .service-grid, .project-grid, .skills-grid, .education-grid { grid-template-columns: 1fr; }
+  .service-card { min-height: 245px; }
+  .projects-header { display: block; }
+  .filters { margin-top: 24px; }
+  .timeline { padding-left: 22px; }
+  .timeline-item::before { left: -30px; }
+  .about-details { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 420px) {
+  .about-details { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 57px; }
+  .btn { padding: 12px 15px; }
+}
+
+
+/* =========================================================
+   REFINED EDITORIAL PASS — stronger hierarchy, richer layouts,
+   and more intentional color balance.
+   ========================================================= */
+:root {
+  --accent-teal: #47736F;
+  --accent-amber: #B98D4D;
+  --ink-deep: #1B2A38;
+  --paper-shadow: #D8E0E7;
+}
+
+/* Sharper editorial rhythm */
+.section { position: relative; }
+.section-heading { max-width: 850px; }
+.section-title { max-width: 850px; }
+.eyebrow { font-size: 9px; letter-spacing: 2.8px; }
+
+/* Navigation: compact, confident, and crisp */
+header { box-shadow: 0 8px 28px rgba(27,42,56,.045); }
+.navbar { min-height: 76px; }
+.brand { font-size: 27px; }
+.nav-links a { font-size: 9px; letter-spacing: 1.35px; }
+.nav-contact { padding: 13px 20px; }
+
+/* Hero cover: more like a designed magazine opening spread */
+.hero {
+  min-height: 790px;
+  background:
+    linear-gradient(110deg, rgba(247,248,250,.97) 0%, rgba(232,237,242,.94) 62%, rgba(216,224,231,.92) 100%);
+  border-bottom: 1px solid #c7d1da;
+  position: relative;
+  isolation: isolate;
+}
+.hero::before {
+  width: min(52vw, 760px); height: min(52vw, 760px);
+  right: -12vw; top: 9%; border-radius: 50%;
+  background: radial-gradient(circle, #d5dfe6 0%, #d5dfe6 58%, rgba(213,223,230,0) 59%);
+  opacity: .9;
+}
+.hero::after {
+  content: "PORTFOLIO / 2026";
+  position: absolute; right: 4.5%; bottom: 28px;
+  width: auto; height: auto; border: 0; border-radius: 0;
+  color: #748392; font: 700 9px var(--sans); letter-spacing: 3px;
+  opacity: 1; background: transparent;
+}
+.hero-grid { grid-template-columns: minmax(0,1.08fr) minmax(310px,.92fr); gap: clamp(34px,6vw,92px); }
+.hero-content { position: relative; z-index: 2; padding: 26px 0; }
+.hero-label { font-size: 8px; letter-spacing: 1.7px; padding: 10px 14px; margin-bottom: 34px; }
+.hero h1 {
+  font-size: clamp(68px, 8.6vw, 124px);
+  line-height: .82; letter-spacing: -.09em;
+  max-width: 780px;
+}
+.hero h1 em {
+  color: var(--accent-teal);
+  font-size: .69em;
+  margin-top: 10px;
+  padding-left: .05em;
+}
+.hero-description {
+  max-width: 510px; margin-top: 34px;
+  font-size: 13px; line-height: 1.95;
+  border-left-width: 2px; padding-left: 20px;
+}
+.hero-buttons { margin-top: 32px; }
+.btn { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; }
+.hero-note { display: flex; align-items: center; gap: 12px; font-size: 9px; letter-spacing: .45px; margin-top: 30px; }
+.hero-visual { justify-content: flex-end; }
+.photo-frame {
+  max-width: 455px; width: 88%; padding: 12px;
+  background: var(--ink-deep);
+  box-shadow: 18px 18px 0 var(--accent-amber), 0 24px 55px rgba(27,42,56,.14);
+  transform: rotate(0deg);
+}
+.photo-placeholder { min-height: 510px; height: min(56vw, 590px); background: #c5d0d9; }
+.photo-placeholder img { object-position: center 28%; }
+.photo-placeholder strong { font-size: 19px; letter-spacing: -.3px; padding: 62px 20px 18px; }
+.floating-note {
+  top: auto; right: -34px; bottom: 38px;
+  padding: 15px 18px; background: var(--accent-teal);
+  font-size: 9px; letter-spacing: 1.3px;
+}
+
+/* About: image and copy read as one designed spread */
+.about { background: #fff; }
+.about-grid { grid-template-columns: minmax(280px,.78fr) minmax(0,1.22fr); gap: clamp(34px,7vw,100px); align-items: center; }
+.about-image {
+  min-height: 555px; border: 0; padding: 12px;
+  background: var(--ink-deep); box-shadow: 16px 16px 0 var(--paper-shadow);
+}
+.about-image img { min-height: 531px; object-position: center 25%; }
+.about-image::before { left: 22px; top: 22px; background: var(--accent-amber); }
+.about-text .section-title { font-size: clamp(42px,5vw,68px); margin-bottom: 28px; }
+.about-text > p { max-width: 650px; font-size: 13px; line-height: 2; }
+.about-details { margin-top: 34px; }
+.detail-item { padding: 18px 16px 18px 0; }
+.detail-item span { font-size: 8px; letter-spacing: 1.7px; }
+.detail-item strong { font-size: 12px; }
+
+/* Expertise: numbered editorial tiles */
+.services { background: var(--ink-deep); }
+.services .section-title { font-size: clamp(44px,6vw,74px); }
+.service-grid { margin-top: 48px; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1px; }
+.service-card { min-height: 315px; padding: clamp(25px,3.2vw,43px); }
+.service-icon { width: 54px; height: 54px; display: grid; place-items: center; border: 1px solid rgba(196,154,85,.45); border-radius: 50%; font-size: 24px; margin-bottom: 38px; }
+.service-card h3 { font-size: clamp(22px,2.2vw,29px); }
+.service-card p { max-width: 290px; font-size: 11px; line-height: 1.95; }
+.service-number { display: block; border-top: 1px solid #526373; padding-top: 16px; }
+
+/* Experience: clearer cards and more breathing room */
+.experience { background: #e8edf2; }
+.experience .section-title { font-size: clamp(42px,5.8vw,70px); }
+.timeline { max-width: 970px; margin: 0 auto 0 8px; }
+.timeline-item { padding: clamp(25px,3.5vw,42px); margin-bottom: 22px; box-shadow: 9px 9px 0 rgba(54,81,107,.07); }
+.timeline-item h3 { font-size: clamp(25px,3vw,35px); }
+.timeline-item ul { max-width: 780px; }
+.timeline-item li { font-size: 12px; line-height: 1.95; padding-left: 3px; }
+
+/* Projects: make the work gallery the visual centerpiece */
+.projects { background: #fff; }
+.projects-header { margin-bottom: 48px; }
+.projects-header .section-title { font-size: clamp(44px,6vw,76px); }
+.project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px; }
+.project-card { background: #e8edf2; border: 1px solid #d8e0e7; transition: transform .35s, box-shadow .35s; }
+.project-card:hover { transform: translateY(-7px); box-shadow: 0 18px 36px rgba(27,42,56,.12); }
+.project-image { min-height: 290px; }
+.project-placeholder { min-height: 290px; padding: 30px; }
+.project-placeholder::before { top: 22px; left: 24px; }
+.project-placeholder strong { max-width: 430px; font-size: clamp(27px,3.5vw,43px); letter-spacing: -.04em; }
+.project-placeholder span { font-family: var(--serif); font-size: 43px; }
+.project-info { padding: 25px 28px 29px; }
+.project-info h3 { font-size: 27px; letter-spacing: -.4px; }
+.project-info p { max-width: 560px; font-size: 11px; line-height: 1.9; }
+
+/* Skills: less dense, more intentional grouping */
+.skills { background: #e8edf2; }
+.skills-grid { gap: 1px; }
+.skill-group { padding: clamp(24px,3vw,36px); min-height: 190px; }
+.skill-group h3 { font-size: 23px; }
+.skill-tag { padding: 8px 11px; font-size: 9px; background: #f7f8fa; }
+
+/* Education and recognition: two balanced editorial panels */
+.education-grid { gap: 1px; }
+.education-card, .recognition-card { padding: clamp(28px,4vw,48px); }
+.education-card h3, .recognition-card h3 { font-size: clamp(25px,3vw,34px); }
+.education-card p, .recognition-card p { font-size: 12px; line-height: 1.9; }
+
+/* Contact: strong closing page with a cleaner form */
+.contact { padding-top: 112px; padding-bottom: 112px; }
+.contact-grid { gap: clamp(35px,6vw,80px); align-items: center; }
+.contact-intro h2 { font-size: clamp(48px,6.5vw,88px); }
+.contact-intro > p { max-width: 470px; font-size: 13px; line-height: 1.9; }
+.contact-form { box-shadow: 12px 12px 0 rgba(196,154,85,.75); }
+.contact-form h3 { font-size: 32px; }
+.form-group input, .form-group textarea { padding: 13px 14px; }
+.form-submit { min-height: 48px; }
+footer { padding-top: 35px; }
+
+/* Responsive refinements */
+@media (max-width: 900px) {
+  .hero { min-height: auto; }
+  .hero-grid { grid-template-columns: minmax(0,1.05fr) minmax(250px,.95fr); }
+  .hero h1 { font-size: clamp(58px,8.5vw,88px); }
+  .photo-frame { width: 92%; }
+  .photo-placeholder { min-height: 410px; height: 52vw; }
+  .about-grid { grid-template-columns: .82fr 1.18fr; }
+  .about-image, .about-image img { min-height: 440px; }
+  .service-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 680px) {
+  .hero { padding: 108px 0 66px; }
+  .hero::before { width: 90vw; height: 90vw; right: -35vw; top: 34%; }
+  .hero::after { right: 5%; bottom: 16px; font-size: 8px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+  .hero h1 { font-size: clamp(58px,16vw,86px); }
+  .hero-description { font-size: 12px; }
+  .hero-visual { margin: 10px 14px 18px 0; }
+  .photo-frame { width: 90%; max-width: 430px; margin: 0 auto; }
+  .photo-placeholder { min-height: 420px; height: 112vw; max-height: 540px; }
+  .floating-note { right: -14px; bottom: 25px; }
+  .about-grid { grid-template-columns: 1fr; gap: 42px; }
+  .about-image { max-width: 430px; min-height: 420px; }
+  .about-image img { min-height: 396px; }
+  .about-text .section-title { font-size: clamp(42px,12vw,60px); }
+  .service-grid { grid-template-columns: 1fr; }
+  .service-card { min-height: 255px; }
+  .project-grid { grid-template-columns: 1fr; gap: 18px; }
+  .project-image, .project-placeholder { min-height: 245px; }
+  .skills-grid { grid-template-columns: 1fr; }
+  .contact { padding-top: 78px; padding-bottom: 78px; }
+  .contact-form { box-shadow: 7px 7px 0 rgba(196,154,85,.75); }
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  border: none;
+  background: none;
+  color: var(--charcoal);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -15px;
+  min-width: 200px;
+  padding: 12px 0;
+  list-style: none;
+  background: white;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 25px rgba(36,52,71,.10);
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 18px;
+  font-size: 12px;
+}
+
+.dropdown-menu a:hover {
+  background: var(--pink);
+}
+
+
+
+/* PROJECT GALLERY + SLIDESHOW */
+.project-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-gallery-card { cursor: pointer; overflow: hidden; }
+.project-gallery-card .project-image { position: relative; height: 290px; min-height: 290px; overflow: hidden; background: #dce2e8; }
+.project-gallery-card .project-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .5s ease; }
+.project-gallery-card:hover .project-image img { transform: scale(1.04); }
+.project-gallery-card .project-info { padding: 25px 28px 29px; }
+.project-gallery-card .project-info p { line-height: 1.9; }
+.project-gallery-card .project-overlay { pointer-events: none; }
+.preview-content { width: min(900px, 100%); padding: 25px; }
+.preview-gallery { position: relative; width: 100%; height: min(60vh, 520px); display: flex; align-items: center; justify-content: center; background: #e8edf2; overflow: hidden; }
+.preview-gallery img { display: block; width: 100%; height: 100%; max-height: none; object-fit: contain; }
+.gallery-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 42px; height: 42px; border: 0; border-radius: 50%; background: rgba(27,42,56,.88); color: #fff; font-size: 28px; line-height: 1; display: flex; align-items: center; justify-content: center; }
+.gallery-arrow:hover { background: var(--accent-teal); }
+.gallery-prev { left: 15px; }
+.gallery-next { right: 15px; }
+.gallery-counter { position: absolute; right: 15px; bottom: 15px; padding: 7px 12px; background: rgba(27,42,56,.88); color: #fff; font-size: 11px; letter-spacing: 1px; }
+.preview-content h3 { margin-top: 25px; }
+.preview-content > p { line-height: 1.9; }
+@media (max-width: 680px) {
+  .project-gallery-grid { grid-template-columns: 1fr; }
+  .project-gallery-card .project-image { height: 245px; min-height: 245px; }
+  .preview-content { padding: 15px; }
+  .preview-gallery { height: 45vh; }
+  .gallery-arrow { width: 36px; height: 36px; }
+  .preview-content h3 { font-size: 23px; }
+}
+
+
+/* NAVIGATION UX REFINEMENT */
+header{background:rgba(250,251,252,.94);border-bottom:1px solid rgba(27,42,56,.10);box-shadow:0 5px 24px rgba(27,42,56,.055);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.navbar{min-height:78px;height:78px;gap:28px}
+.brand{flex:0 0 auto;color:var(--ink-deep)}
+.primary-nav{margin-left:auto}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2vw,30px);list-style:none}
+.nav-links>li{position:relative}
+.nav-links .nav-link,.dropdown-toggle{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 1px;color:#465565;background:transparent;border:0;font:700 10px/1 var(--sans);letter-spacing:1.15px;text-transform:uppercase;white-space:nowrap;transition:color .2s ease}
+.nav-links .nav-link::after,.dropdown-toggle::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;width:100%;background:var(--accent-amber);transform:scaleX(0);transform-origin:left center;transition:transform .22s ease}
+.nav-links .nav-link:hover,.dropdown-toggle:hover,.nav-links .nav-link.active,.dropdown-toggle.active{color:var(--ink-deep)}
+.nav-links .nav-link:hover::after,.dropdown-toggle:hover::after,.nav-links .nav-link.active::after,.dropdown-toggle.active::after{transform:scaleX(1)}
+.nav-links .nav-link:focus-visible,.dropdown-toggle:focus-visible,.nav-contact:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--accent-teal);outline-offset:5px}
+.dropdown-toggle{cursor:pointer}
+.chevron{width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s ease}
+.dropdown.open .chevron{transform:rotate(225deg) translate(-1px,-1px)}
+.dropdown-menu{display:block;position:absolute;top:calc(100% - 1px);left:-18px;min-width:238px;padding:9px;margin:0;list-style:none;background:#fff;border:1px solid #dce3e8;box-shadow:0 18px 42px rgba(27,42,56,.13);opacity:0;visibility:hidden;transform:translateY(9px);transition:opacity .2s ease,transform .2s ease,visibility .2s;z-index:120}
+.dropdown:hover .dropdown-menu,.dropdown:focus-within .dropdown-menu,.dropdown.open .dropdown-menu{opacity:1;visibility:visible;transform:translateY(0)}
+.dropdown-menu li{width:100%}
+.dropdown-menu .nav-link{display:flex;width:100%;min-height:42px;padding:0 12px;font-size:9px;letter-spacing:.8px;text-transform:none}
+.dropdown-menu .nav-link::after{display:none}
+.dropdown-menu .nav-link:hover,.dropdown-menu .nav-link.active{background:#edf2f4;color:var(--accent-teal)}
+.nav-contact{flex:0 0 auto;display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0 19px;background:var(--ink-deep);color:#fff;font-size:9px;letter-spacing:1.1px;text-transform:uppercase;transition:background .2s ease,transform .2s ease}
+.nav-contact span{font-size:15px;line-height:1}
+.nav-contact:hover{background:var(--accent-teal);transform:translateY(-1px)}
+.menu-toggle{display:none;width:44px;height:44px;padding:11px;border:1px solid #d5dee5;background:transparent;color:var(--ink-deep);cursor:pointer}
+.menu-toggle span{display:block;width:19px;height:2px;margin:4px auto;background:currentColor;transition:transform .2s ease,opacity .2s ease}
+.menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-6px) rotate(-45deg)}
+html{scroll-padding-top:104px}
+section[id]{scroll-margin-top:96px}
+@media(max-width:900px) and (min-width:681px){.navbar{gap:16px}.nav-links{gap:13px}.nav-links .nav-link,.dropdown-toggle{font-size:9px;letter-spacing:.7px}.nav-contact{padding:0 13px}}
+@media(max-width:680px){
+ .navbar{min-height:68px;height:68px}
+ .menu-toggle{display:block;margin-left:auto}
+ .primary-nav{position:absolute;top:68px;left:0;right:0;margin:0}
+ .nav-links{display:flex;position:absolute;top:0;left:0;right:0;max-height:calc(100vh - 68px);overflow-y:auto;flex-direction:column;align-items:stretch;gap:2px;padding:14px 5% 22px;background:rgba(250,251,252,.99);border-bottom:1px solid #d5dee5;box-shadow:0 18px 28px rgba(27,42,56,.10);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);transition:opacity .2s ease,transform .2s ease,visibility .2s}
+ .nav-links.open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+ .nav-links>li{width:100%}
+ .nav-links .nav-link,.dropdown-toggle{display:flex;width:100%;min-height:47px;padding:0 10px;font-size:10px;letter-spacing:1px}
+ .nav-links .nav-link::after,.dropdown-toggle::after{left:10px;right:auto;bottom:5px;width:30px}
+ .dropdown-menu{position:static;min-width:0;padding:4px 0 6px 12px;border:0;border-left:1px solid #cbd6dc;box-shadow:none;background:transparent;opacity:1;visibility:visible;transform:none;display:none}
+ .dropdown.open .dropdown-menu{display:block}
+ .dropdown-menu .nav-link{min-height:40px}
+ .nav-contact{display:none}
+}
+@media(prefers-reduced-motion:reduce){.nav-links *,.dropdown-menu,.menu-toggle span{transition:none!important}}
+
+
+
+/* KEY CONTRIBUTIONS — clean text-first layout */
+.key-contributions {
+  background: #f3f7fa;
+}
+.key-contributions-heading {
+  max-width: 720px;
+  margin-bottom: 38px;
+}
+.key-contributions-heading .section-subtitle {
+  max-width: 650px;
+}
+.contribution-list {
+  border-top: 1px solid #d8e2e9;
+}
+.contribution-item {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) minmax(150px, 220px);
+  gap: 24px;
+  align-items: start;
+  padding: 27px 4px;
+  border-bottom: 1px solid #d8e2e9;
+  transition: padding .25s ease, background .25s ease;
+}
+.contribution-item:hover {
+  padding-left: 12px;
+  padding-right: 12px;
+  background: rgba(255,255,255,.62);
+}
+.contribution-number {
+  color: #0789b8;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  padding-top: 2px;
+}
+.contribution-category {
+  display: inline-block;
+  color: #477187;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 6px;
+}
+.contribution-copy h3 {
+  color: #172f45;
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: 650;
+  margin-bottom: 7px;
+}
+.contribution-copy p {
+  max-width: 760px;
+  color: #647482;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.contribution-tool {
+  justify-self: end;
+  color: #527184;
+  background: #e6f0f5;
+  border-radius: 4px;
+  padding: 7px 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: right;
+}
+@media (max-width: 700px) {
+  .key-contributions { padding-top: 78px; padding-bottom: 78px; }
+  .contribution-item {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 12px;
+    padding: 22px 0;
+  }
+  .contribution-tool {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: -3px;
+  }
+  .contribution-copy h3 { font-size: 17px; }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+  <div class="container navbar">
+    <a href="#home" class="brand">mariah<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="dropdown" id="moreDropdown">
+          <button class="dropdown-toggle" id="moreToggle" type="button" aria-expanded="false" aria-controls="moreMenu">
+            More <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="dropdown-menu" id="moreMenu">
+            <li><a class="nav-link" href="#expertise">Expertise</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#education">Education & Recognition</a></li>
+            <li><a class="nav-link" href="#key-contributions">Key Contributions</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <a href="#contact" class="nav-contact">Let's Talk <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="hero-content reveal">
+      <div class="hero-label">INDUSTRIAL ENGINEER · SUPPLY CHAIN & DATA ANALYTICS</div>
+
+      <h1>Turning data into<br><em>better decisions.</em></h1>
+
+      <p class="hero-description">
+        I'm <strong>Mariah Mervette D. Mescala</strong>, an Industrial Engineer with
+        over 3 years of combined experience in supply chain operations,
+        data analytics, ERP systems, and logistics coordination. I use data,
+        technology, and process improvement to support better business decisions.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+
+      <div class="hero-note">
+        <span class="availability-dot"></span>
+        Open to professional opportunities & collaborations
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="photo-frame">
+        <div class="photo-placeholder">
+           <img src="maria-pic - Copy.png" alt="Mariah Mervette D. Mescala">
+          <strong>Mariah Mervette D. Mescala</strong>
+        </div>
+        <div class="floating-note">Data-driven. Process-focused.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container about-grid">
+
+  <div class="about-image reveal">
+  <img src="maria-formal.png" alt="Mariah Mervette D. Mescala">
+</div>
+
+    <div class="about-text reveal">
+      <div class="eyebrow">Get to know me</div>
+
+      <h2 class="section-title">
+        Engineering insight into <em>action.</em>
+      </h2>
+
+      <p>
+        I am an Industrial Engineer with professional experience across
+        FMCG, manufacturing, and logistics environments. My work brings
+        together operational analysis, reporting, ERP systems, and
+        cross-functional coordination to help teams work more effectively.
+      </p>
+
+      <p>
+        I have worked with SAP S/4HANA, Power BI, Advanced Excel, VBA,
+        and workflow automation. From maintaining operational dashboards
+        to supporting system migration and documenting processes, I value
+        accuracy, clear communication, and practical improvements.
+      </p>
+
+      <p>
+        I approach each project with analytical thinking and attention
+        to detail, while collaborating with stakeholders to understand
+        operational needs and turn findings into actionable improvements.
+      </p>
+
+      <div class="about-details">
+        <div class="detail-item">
+          <span>Education</span>
+          <strong>BS Industrial Engineering · UST</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Location</span>
+          <strong>Quezon City, Philippines</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Specialization</span>
+          <strong>Supply Chain & Data Analytics</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Experience</span>
+          <strong>3+ Years Combined Experience</strong>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="expertise">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="eyebrow">Areas of expertise</div>
+      <h2 class="section-title">Where I <em>add value.</em></h2>
+      <p class="section-subtitle">
+        Core areas of work developed through experience in supply chain,
+        data operations, logistics, and manufacturing environments.
+      </p>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-card reveal">
+        <div class="service-icon">▥</div>
+        <h3>Supply Chain & Operations</h3>
+        <p>Logistics coordination, shipment reporting, operational monitoring, master data management, and supply chain process support.</p>
+        <span class="service-number">01 / OPERATIONS</span>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">▤</div>
+        <h3>Data Analytics & Reporting</h3>
+        <p>Power BI dashboards, Advanced Excel reporting, KPI tracking, data analysis, and actionable insight generation for business teams.</p>
+        <span class="service-number">02 / ANALYTICS</span>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">⌘</div>
+        <h3>Systems & Process Improvement</h3>
+        <p>SAP ERP support, S/4HANA migration coordination, workflow automation, process documentation, and continuous improvement.</p>
+        <span class="service-number">03 / TRANSFORMATION</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROFESSIONAL EXPERIENCE -->
+<section class="section experience" id="experience">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="eyebrow">Career journey</div>
+      <h2 class="section-title">Professional <em>experience.</em></h2>
+      <p class="section-subtitle">Experience across supply chain operations, data services, master data management, and manufacturing.</p>
+    </div>
+    <div class="timeline">
+      <article class="timeline-item reveal">
+        <div class="timeline-meta">March 2026 – Present</div>
+        <h3>Supply Chain Analyst</h3>
+        <div class="timeline-company">Henkel Asia Pacific Centre Inc. · Makati, Philippines</div>
+        <ul>
+          <li>Leads S/4HANA migration activities, overseeing existing macros and coordinating smooth reporting and operational transitions.</li>
+          <li>Analyzes shipment weights and logistics costing for Global Sustainability Reporting in coordination with logistics teams, contributing to 15% time savings.</li>
+          <li>Develops and maintains 23 Supply Chain OTC and Logistics dashboards, resolving SAP and reporting concerns to improve operational visibility.</li>
+        </ul>
+      </article>
+      <article class="timeline-item reveal">
+        <div class="timeline-meta">June 2025 – March 2026</div>
+        <h3>Data Operations Specialist</h3>
+        <div class="timeline-company">Nestlé Business Services Inc. · Makati, Philippines</div>
+        <ul>
+          <li>Built and maintained Finance and Supply Chain Power BI dashboards for the Oceania region.</li>
+          <li>Developed a Power Automate workflow to track dashboard enhancement requests.</li>
+          <li>Onboarded and trained two team members and established process documentation through MS Fabric.</li>
+          <li>Collaborated with stakeholders on issue resolution and root cause analysis; recognized for stakeholder management.</li>
+        </ul>
+      </article>
+      <article class="timeline-item reveal">
+        <div class="timeline-meta">January 2024 – May 2025</div>
+        <h3>Master Data Management – Junior Associate</h3>
+        <div class="timeline-company">DB Schenker Philippines · Taguig, Philippines</div>
+        <ul>
+          <li>Handled Singapore customs documentation and developed regional operational Power BI dashboards.</li>
+          <li>Managed customer and vendor data for Chile and Peru using SAP, MDM CPI, and TANGO, with KPI tracking and monthly stakeholder calls.</li>
+          <li>Supported SAP S/4HANA data migration during the DSV acquisition, helping standardize processes and strengthen APAC collaboration.</li>
+        </ul>
+      </article>
+      <article class="timeline-item reveal">
+        <div class="timeline-meta">October 2022 – January 2023</div>
+        <h3>Production & Systems Engineering Intern</h3>
+        <div class="timeline-company">NutriAsia Inc. · Meycauayan, Bulacan</div>
+        <ul>
+          <li>Conducted warehouse time-and-motion studies to identify congestion bottlenecks and proposed improvements to throughput.</li>
+          <li>Prepared SOP documentation and coordinated with production, logistics, and procurement teams.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT GALLERY -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <div class="projects-header reveal">
+      <div>
+        <div class="eyebrow">Selected work</div>
+        <h2 class="section-title">Project <em>gallery.</em></h2>
+        <p class="section-subtitle">A selection of dashboards, reporting workflows, enterprise tools, and process documentation.</p>
+      </div>
+    </div>
+
+    <div class="project-grid project-gallery-grid">
+      <article class="project-card project-gallery-card reveal"
+        data-title="Dashboarding and Analytics"
+        data-description="A collection of dashboards and analytical reports created to present operational data in a clear and organized format. These visuals highlight reporting layouts, performance tracking, and data insights."
+        data-images="images/projects/dashboard-1.jpg|images/projects/dashboard-2.jpg|images/projects/dashboard-3.jpg|images/projects/dashboard-4.jpg|images/projects/dashboard-5.jpg|images/projects/dashboard-6.jpg">
+        <div class="project-image"><img src="images/projects/dashboard-1.jpg" alt="Dashboarding and Analytics" loading="lazy"><div class="project-overlay"><span>View Project ↗</span></div></div>
+        <div class="project-info"><span>01 · Data Analytics</span><h3>Dashboarding and Analytics</h3><p>A collection of dashboards and analytical reports created to present operational data in a clear and organized format. These visuals highlight reporting layouts, performance tracking, and data insights.</p></div>
+      </article>
+
+      <article class="project-card project-gallery-card reveal"
+        data-title="Ticket Handling and Reporting"
+        data-description="A collection of ticket-handling views and reporting materials used to document, monitor, and communicate issue status. The gallery presents examples of ticket workflows and reports that support follow-up and visibility."
+        data-images="images/projects/ticket-1.jpg|images/projects/ticket-2.jpg|images/projects/ticket-3.jpg|images/projects/ticket-4.jpg|images/projects/ticket-5.jpg|images/projects/ticket-6.jpg|images/projects/ticket-7.jpg">
+        <div class="project-image"><img src="images/projects/ticket-1.jpg" alt="Ticket Handling and Reporting" loading="lazy"><div class="project-overlay"><span>View Project ↗</span></div></div>
+        <div class="project-info"><span>02 · Operations Support</span><h3>Ticket Handling and Reporting</h3><p>A collection of ticket-handling views and reporting materials used to document, monitor, and communicate issue status. The gallery presents examples of ticket workflows and reports that support follow-up and visibility.</p></div>
+      </article>
+
+      <article class="project-card project-gallery-card reveal"
+        data-title="SAP and ERP Tools"
+        data-description="A visual overview of SAP and other ERP tools used in enterprise and supply chain operations. The screenshots showcase system interfaces and tools involved in day-to-day data and process management."
+        data-images="images/projects/sap-1.jpg|images/projects/sap-2.jpg|images/projects/sap-3.jpg|images/projects/sap-4.jpg|images/projects/sap-5.jpg">
+        <div class="project-image"><img src="images/projects/sap-1.jpg" alt="SAP and ERP Tools" loading="lazy"><div class="project-overlay"><span>View Project ↗</span></div></div>
+        <div class="project-info"><span>03 · Enterprise Systems</span><h3>SAP and ERP Tools</h3><p>A visual overview of SAP and other ERP tools used in enterprise and supply chain operations. The screenshots showcase system interfaces and tools involved in day-to-day data and process management.</p></div>
+      </article>
+
+      <article class="project-card project-gallery-card reveal"
+        data-title="Desktop Procedure Establishment"
+        data-description="A documented desktop procedure outlining the steps involved in completing a specific operational task. It provides a clear reference to support consistency, accuracy, and standardized execution."
+        data-images="images/projects/desktop-procedure-1.jpg">
+        <div class="project-image"><img src="images/projects/desktop-procedure-1.jpg" alt="Desktop Procedure Establishment" loading="lazy"><div class="project-overlay"><span>View Project ↗</span></div></div>
+        <div class="project-info"><span>04 · Process Documentation</span><h3>Desktop Procedure Establishment</h3><p>A documented desktop procedure outlining the steps involved in completing a specific operational task. It provides a clear reference to support consistency, accuracy, and standardized execution.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- KEY CONTRIBUTIONS -->
+<section class="section key-contributions" id="key-contributions">
+  <div class="container">
+    <div class="key-contributions-heading reveal">
+      <div class="eyebrow">Selected experience highlights</div>
+      <h2 class="section-title">Key <em>contributions.</em></h2>
+      <p class="section-subtitle">
+        Selected initiatives and contributions from my professional experience, summarized without disclosing confidential company information.
+      </p>
+    </div>
+
+    <div class="contribution-list">
+      <article class="contribution-item reveal">
+        <span class="contribution-number">01</span>
+        <div class="contribution-copy">
+          <span class="contribution-category">ANALYTICS & REPORTING</span>
+          <h3>Supply Chain Analytics Dashboards</h3>
+          <p>Developed and maintained 23 Supply Chain OTC and Logistics dashboards to improve operational visibility and support timely business reporting.</p>
+        </div>
+        <span class="contribution-tool">Power BI · SAP Reporting</span>
+      </article>
+
+      <article class="contribution-item reveal">
+        <span class="contribution-number">02</span>
+        <div class="contribution-copy">
+          <span class="contribution-category">ERP & TRANSFORMATION</span>
+          <h3>SAP S/4HANA Migration Coordination</h3>
+          <p>Supported the S/4HANA migration by overseeing existing macros and coordinating report and operational transitions to help maintain continuity.</p>
+        </div>
+        <span class="contribution-tool">SAP S/4HANA · Coordination</span>
+      </article>
+
+      <article class="contribution-item reveal">
+        <span class="contribution-number">03</span>
+        <div class="contribution-copy">
+          <span class="contribution-category">WORKFLOW AUTOMATION</span>
+          <h3>Dashboard Enhancement Tracking</h3>
+          <p>Created a Power Automate workflow to track dashboard enhancement requests and support a more organized follow-up process.</p>
+        </div>
+        <span class="contribution-tool">Power Automate</span>
+      </article>
+
+      <article class="contribution-item reveal">
+        <span class="contribution-number">04</span>
+        <div class="contribution-copy">
+          <span class="contribution-category">PROCESS IMPROVEMENT</span>
+          <h3>Warehouse Process Improvement</h3>
+          <p>Conducted time-and-motion studies to identify warehouse congestion bottlenecks and proposed improvements that were implemented to improve throughput.</p>
+        </div>
+        <span class="contribution-tool">Time & Motion Study</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills" id="skills">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="eyebrow">My capabilities</div>
+      <h2 class="section-title">Skills & <em>tools.</em></h2>
+      <p class="section-subtitle">
+        Technical and professional capabilities applied across analytics, enterprise systems, and operational improvement.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal"><h3>01. Data Analytics & Reporting</h3><div class="skill-tags">
+        <span class="skill-tag">Power BI</span><span class="skill-tag">Advanced Excel</span><span class="skill-tag">VBA</span><span class="skill-tag">Python</span><span class="skill-tag">RStudio</span><span class="skill-tag">Statistical Analysis</span>
+      </div></div>
+      <div class="skill-group reveal"><h3>02. ERP & Enterprise Systems</h3><div class="skill-tags">
+        <span class="skill-tag">SAP S/4HANA</span><span class="skill-tag">SAP ECC</span><span class="skill-tag">MDM CPI</span><span class="skill-tag">TANGO</span><span class="skill-tag">Jira</span><span class="skill-tag">SharePoint</span>
+      </div></div>
+      <div class="skill-group reveal"><h3>03. Automation & Documentation</h3><div class="skill-tags">
+        <span class="skill-tag">Power Automate</span><span class="skill-tag">Low-code Automation</span><span class="skill-tag">MS Fabric Documentation</span><span class="skill-tag">Process Documentation</span>
+      </div></div>
+      <div class="skill-group reveal"><h3>04. Process & Quality</h3><div class="skill-tags">
+        <span class="skill-tag">Lean Six Sigma</span><span class="skill-tag">Process Mapping</span><span class="skill-tag">Root Cause Analysis</span><span class="skill-tag">Regulatory Compliance</span><span class="skill-tag">Auditing</span>
+      </div></div>
+      <div class="skill-group reveal"><h3>05. Supply Chain & Operations</h3><div class="skill-tags">
+        <span class="skill-tag">Logistics Coordination</span><span class="skill-tag">Shipment Reporting</span><span class="skill-tag">Master Data Management</span><span class="skill-tag">KPI Tracking</span><span class="skill-tag">Operational Analytics</span>
+      </div></div>
+      <div class="skill-group reveal"><h3>06. Professional Skills</h3><div class="skill-tags">
+        <span class="skill-tag">Project Management</span><span class="skill-tag">Cross-functional Collaboration</span><span class="skill-tag">Analytical Thinking</span><span class="skill-tag">Actionable Insights</span><span class="skill-tag">Adaptive Communication</span><span class="skill-tag">Attention to Detail</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- EDUCATION & RECOGNITION -->
+<section class="section education" id="education">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="eyebrow">Academic background</div>
+      <h2 class="section-title">Education & <em>recognition.</em></h2>
+      <p class="section-subtitle">Academic foundations, professional development, and selected achievements.</p>
+    </div>
+    <div class="education-grid">
+      <div class="education-card reveal">
+        <div class="edu-meta">2019 – 2023 · Manila, Philippines</div>
+        <h3>Bachelor of Science in Industrial Engineering</h3>
+        <p>University of Santo Tomas</p>
+        <p><strong>General Weighted Average:</strong> 1.343</p>
+        <div class="publication-list">
+          <p><strong>Published Research</strong></p>
+          <p>“Factors Affecting Employee Retention Among Filipinos: Integrating Job Embeddedness Theory on BPO Employees”</p>
+          <p><a href="https://doi.org/10.46254/AN13.20230674" target="_blank" rel="noopener">View publication DOI ↗</a></p>
+          <p style="margin-top:10px;">“Design And Development of User-Based Traffic Signals in the National Capital Region”</p>
+        </div>
+      </div>
+      <div class="recognition-card reveal">
+        <div class="edu-meta">Selected highlights</div>
+        <h3>Achievements & Development</h3>
+        <ul>
+          <li>2nd Placer – 13th IEOM Human Factors and Ergonomics Competition, Manila Conference</li>
+          <li>Dean’s Lister – AY 2018–2019 and 2022–2023</li>
+          <li>Best Data Ops Sustain – Nestlé, 2025</li>
+          <li>Project Forward: Batch Athena Graduate – DB Schenker, 2024</li>
+          <li>Certificate of Recognition – 3rd Industrial Engineering Students Research Colloquium, 2023</li>
+          <li>SAP Business One Certification</li>
+          <li>Henkel Digi-Upskilling for AI & Python Training with Internship – Ongoing</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-intro reveal">
+      <div class="eyebrow">Let's connect</div>
+
+      <h2>Have an idea?<br>Let's make it <em>happen.</em></h2>
+
+      <p>
+        For professional opportunities, collaboration, or questions about my work, feel free to get in touch.
+      </p>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">✉</div>
+        <div>
+          <small>Email Address</small>
+          <strong>mariahmdmescala@gmail.com</strong>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">↗</div>
+        <div>
+          <small>LinkedIn</small>
+          <strong>linkedin.com/in/mariahmervette-mescala</strong>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">◎</div>
+        <div>
+          <small>Location</small>
+          <strong>Quezon City, Philippines</strong>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="mailto:mariahmdmescala@gmail.com">Email ↗</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <h3>Send me a message</h3>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text"
+            placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email"
+            placeholder="Enter your email" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text"
+          placeholder="What would you like to discuss?" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message"
+          placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <button type="submit" class="form-submit">
+        Send Message ↗
+      </button>
+
+      <p id="formStatus" role="status"></p>
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-logo">mariah<span>.</span></div>
+      <p>Data-driven thinking. Operational impact.</p>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Mariah Mervette D. Mescala. All rights reserved.</span>
+      <span>Industrial Engineering · Supply Chain · Data Analytics</span>
+    </div>
+  </div>
+</footer>
+
+<!-- PROJECT PREVIEW MODAL -->
+<div class="preview-modal" id="previewModal" aria-hidden="true">
+  <div class="preview-content" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+    <button class="preview-close" id="previewClose" aria-label="Close preview">×</button>
+    <div class="preview-gallery">
+      <button class="gallery-arrow gallery-prev" id="galleryPrev" aria-label="Previous image">‹</button>
+      <img id="previewImage" src="" alt="Project image">
+      <button class="gallery-arrow gallery-next" id="galleryNext" aria-label="Next image">›</button>
+      <div class="gallery-counter" id="galleryCounter">1 / 1</div>
+    </div>
+    <h3 id="previewTitle"></h3>
+    <p id="previewDescription"></p>
+  </div>
+</div>
+
+<script>
+// NAVIGATION: MOBILE MENU, DROPDOWN AND PERSISTENT ACTIVE SECTION
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+const moreDropdown = document.getElementById("moreDropdown");
+const moreToggle = document.getElementById("moreToggle");
+
+function closeMobileMenu() {
+  navLinks.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Open navigation");
+  moreDropdown.classList.remove("open");
+  moreToggle.setAttribute("aria-expanded", "false");
+}
+menuToggle.addEventListener("click", () => {
+  const open = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(open));
+  menuToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+});
+moreToggle.addEventListener("click", () => {
+  const open = moreDropdown.classList.toggle("open");
+  moreToggle.setAttribute("aria-expanded", String(open));
+});
+
+const sectionLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+const navSections = sectionLinks.map(link => document.querySelector(link.getAttribute("href"))).filter(Boolean);
+function setActiveNavigation(sectionId) {
+  sectionLinks.forEach(link => {
+    const active = link.getAttribute("href") === `#${sectionId}`;
+    link.classList.toggle("active", active);
+    if (active) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
+  const moreActive = Boolean(moreDropdown.querySelector(".dropdown-menu a.active"));
+  moreToggle.classList.toggle("active", moreActive);
+}
+sectionLinks.forEach(link => link.addEventListener("click", () => {
+  setActiveNavigation(link.getAttribute("href").slice(1));
+  closeMobileMenu();
+}));
+document.querySelectorAll('a[href^="#"]').forEach(link => link.addEventListener("click", () => {
+  const id = link.getAttribute("href").slice(1);
+  if (id) setActiveNavigation(id);
+}));
+const sectionObserver = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting).sort((a,b) => b.intersectionRatio-a.intersectionRatio);
+  if (visible.length) setActiveNavigation(visible[0].target.id);
+}, {rootMargin:"-22% 0px -58% 0px",threshold:[0,.1,.25,.5]});
+navSections.forEach(section => sectionObserver.observe(section));
+document.addEventListener("click", event => {
+  if (!moreDropdown.contains(event.target)) {
+    moreDropdown.classList.remove("open");
+    moreToggle.setAttribute("aria-expanded","false");
+  }
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    closeMobileMenu();
+    moreDropdown.classList.remove("open");
+    moreToggle.setAttribute("aria-expanded","false");
+  }
+});
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 680) {
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded","false");
+    menuToggle.setAttribute("aria-label","Open navigation");
+  }
+});
+
+// KEY CONTRIBUTIONS FILTERS
+const filterButtons = document.querySelectorAll("#key-contributions .filter-btn");
+const contributionCards = document.querySelectorAll("#key-contributions .project-card");
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    filterButtons.forEach(btn => btn.classList.remove("active"));
+    button.classList.add("active");
+    const filter = button.dataset.filter;
+    contributionCards.forEach(card => {
+      const matches = filter === "All" || card.dataset.category === filter;
+      card.style.display = matches ? "block" : "none";
+    });
+  });
+});
+
+// PROJECT PREVIEW MODAL WITH IMAGE SLIDESHOW
+const previewModal = document.getElementById("previewModal");
+const previewTitle = document.getElementById("previewTitle");
+const previewDescription = document.getElementById("previewDescription");
+const previewImage = document.getElementById("previewImage");
+const galleryCounter = document.getElementById("galleryCounter");
+const galleryPrev = document.getElementById("galleryPrev");
+const galleryNext = document.getElementById("galleryNext");
+
+let currentImages = [];
+let currentImageIndex = 0;
+
+function showGalleryImage() {
+  if (!currentImages.length) return;
+  previewImage.src = currentImages[currentImageIndex];
+  previewImage.alt = previewTitle.textContent;
+  galleryCounter.textContent = `${currentImageIndex + 1} / ${currentImages.length}`;
+  const hasMultipleImages = currentImages.length > 1;
+  galleryPrev.style.display = hasMultipleImages ? "flex" : "none";
+  galleryNext.style.display = hasMultipleImages ? "flex" : "none";
+  galleryCounter.style.display = hasMultipleImages ? "block" : "none";
+}
+
+function openProjectPreview(card) {
+  previewTitle.textContent = card.dataset.title || "Project Overview";
+  previewDescription.textContent = card.dataset.description || "";
+  currentImages = (card.dataset.images || "").split("|").map(path => path.trim()).filter(Boolean);
+  currentImageIndex = 0;
+  if (currentImages.length) {
+    previewImage.style.display = "block";
+    showGalleryImage();
+  } else {
+    previewImage.style.display = "none";
+    galleryPrev.style.display = "none";
+    galleryNext.style.display = "none";
+    galleryCounter.style.display = "none";
+  }
+  previewModal.classList.add("show");
+  previewModal.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+
+document.querySelectorAll(".project-gallery-card").forEach(card => {
+  card.addEventListener("click", () => openProjectPreview(card));
+});
+
+function showPreviousImage() {
+  if (!currentImages.length) return;
+  currentImageIndex = (currentImageIndex - 1 + currentImages.length) % currentImages.length;
+  showGalleryImage();
+}
+
+function showNextImage() {
+  if (!currentImages.length) return;
+  currentImageIndex = (currentImageIndex + 1) % currentImages.length;
+  showGalleryImage();
+}
+
+galleryPrev.addEventListener("click", showPreviousImage);
+galleryNext.addEventListener("click", showNextImage);
+
+function closePreview() {
+  previewModal.classList.remove("show");
+  previewModal.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+  previewImage.src = "";
+}
+
+document.getElementById("previewClose").addEventListener("click", closePreview);
+previewModal.addEventListener("click", event => {
+  if (event.target === previewModal) closePreview();
+});
+document.addEventListener("keydown", event => {
+  if (!previewModal.classList.contains("show")) return;
+  if (event.key === "Escape") closePreview();
+  if (event.key === "ArrowLeft") showPreviousImage();
+  if (event.key === "ArrowRight") showNextImage();
+});
+
+// SCROLL REVEAL ANIMATIONS
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// CONTACT FORM
+// This opens the visitor's email application.
+// Replace the recipient below with your actual email address.
+
+document.getElementById("contactForm")
+  .addEventListener("submit", event => {
+    event.preventDefault();
+
+    const form = event.target;
+    const formData = new FormData(form);
+
+    const name = formData.get("name");
+    const email = formData.get("email");
+    const subject = formData.get("subject");
+    const message = formData.get("message");
+
+    const recipient = "mariahmdmescala@gmail.com";
+
+    const mailto =
+      "mailto:" + recipient +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(
+        "Name: " + name +
+        "\nEmail: " + email +
+        "\n\nMessage:\n" + message
+      );
+
+    document.getElementById("formStatus").textContent =
+      "Opening your email application...";
+
+    window.location.href = mailto;
+  });
+</script>
+
+</body>
+</html>
